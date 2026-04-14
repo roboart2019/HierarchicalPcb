@@ -10,7 +10,7 @@ This is inspired by the venerable [`ReplicateLayout`](https://github.com/MitjaNe
 
 **Installation**:
 
-This requires KiCad 8 to run. For now, you have to manually download or clone this repository to the plugin directory. On Windows, this is `C:\Users\<Username>\Documents\KiCad\8.0\3rdparty\plugins`.
+This requires KiCad 9 (the current stable release) to run. It has also been tested with KiCad 8. For now, you have to manually download or clone this repository to the plugin directory. On Windows, this is `C:\Users\<Username>\Documents\KiCad\9.0\3rdparty\plugins` (for KiCad 8, use `...\KiCad\8.0\3rdparty\plugins` instead).
 
 I'm working on getting this deployed to the official repository or on hosting my own.
 
